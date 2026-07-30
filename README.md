@@ -4,7 +4,7 @@ A CSS-based playing card layout created as part of my web development practice.
 
 ## Live Demo
 
-[Your GitHub Pages Link]
+https://soumya829.github.io/playing-cards/
 
 ## Technologies Used
 
