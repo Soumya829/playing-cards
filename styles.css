@@ -1,0 +1,80 @@
+body{
+    background-color: skyblue;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #playing-cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    flex-direction: row;
+    justify-content: center;
+    width: 80%;
+    margin: auto;
+    
+  }
+  
+  .card{
+    background: whitesmoke;
+    width: 90px;
+    height: 150px;;
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+  }
+  .card div{
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+  .card .middle, .card .middle div{
+    font-size: 1.9rem;
+  }
+  .left{
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+  }
+  .middle{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+  }
+  
+  .right{
+    display: flex;
+    flex-direction: column;
+    align-self: flex-end;
+  }
+  .right > div:nth-child(1), .right > div:nth-child(2){
+    transform: rotate(180deg);
+  }
+  .card:nth-child(3),.card:nth-child(5)
+  {
+    color: red;
+  }
+  .card:nth-child(3) .middle div:nth-child(3){
+    transform: rotate(180deg);
+  }
+  .card:nth-child(4) .middle{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .card:nth-child(4) .middle div:nth-child(3), 
+  .card:nth-child(4) .middle div:nth-child(4) {
+    transform: rotate(180deg);
+  }
+  .card:nth-child(5) .middle{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    
+  }
+  .card:nth-child(5) .middle div:nth-child(3){
+    grid-column: 1 / -1;
+    justify-self: center;
+  }
